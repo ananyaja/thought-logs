@@ -26,18 +26,18 @@ thought-logs/
 
 ### Journal
 
-- **[Shifting from Theory to Practice](https://www.google.com/search?q=journal/shifting-from-theory-to-practice.md)** — Moving from passive preparation to hands-on execution.
-- **[Reflection Log](https://www.google.com/search?q=journal/reflection_log.md)** — Ongoing observations and daily lessons learned.
+- **[Shifting from Theory to Practice](journal/shifting-from-theory-to-practice.md)** — Moving from passive preparation to hands-on execution.
+- **[Reflection Log](journal/reflection_log.md)** — Ongoing observations and daily lessons learned.
 
 ### Mental Models
 
-- **[Beyond the Argument: Choosing Solutions Over Noise](https://www.google.com/search?q=mental-models/beyond_the_arguments.md)** — Choiceless awareness, empty boats, and building quiet proof of work over winning debates.
-- **[Trust Over Fear: High-Signal Communication](https://www.google.com/search?q=mental-models/trust_and_communication.md)** — Defaulting to brevity and anchoring deeper explanations in **Result → Impact → Reason**.
-- **[Mental Mastery Playbook](https://www.google.com/search?q=mental-models/mental_mastery_playbook.md)** — Practical systems for focus, self-regulation, and clarity.
-- **[Personal Code](https://www.google.com/search?q=mental-models/personal-code.md)** — Core operating principles and personal boundaries.
+- **[Beyond the Argument: Choosing Solutions Over Noise](mental-models/beyond_the_arguments.md)** — Choiceless awareness, empty boats, and building quiet proof of work over winning debates.
+- **[Trust Over Fear: High-Signal Communication](mental-models/trust_and_communication.md)** — Defaulting to brevity and anchoring deeper explanations in **Result → Impact → Reason**.
+- **[Mental Mastery Playbook](mental-models/mental_mastery_playbook.md)** — Practical systems for focus, self-regulation, and clarity.
+- **[Personal Code](mental-models/personal-code.md)** — Core operating principles and personal boundaries.
 
 ### Framework
 
-- **[The Abundance and Purpose Compass](https://www.google.com/search?q=framework/the-abundance-and-purpose-compass.md)** — Guiding framework for intentional direction and meaningful work.
+- **[The Abundance and Purpose Compass](framework/the-abundance-and-purpose-compass.md)** — Guiding framework for intentional direction and meaningful work.
 
 *“Isolation is not innovation. Learning can never be a lonely race.”*
