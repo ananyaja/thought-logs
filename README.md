@@ -12,13 +12,13 @@ thought-logs/
 ├── README.md
 ├── LICENSE
 ├── journal/
-│   ├── reflection_log.md
+│   ├── reflection-log.md
 │   └── shifting-from-theory-to-practice.md
 ├── mental-models/
-│   ├── beyond_the_arguments.md
-│   ├── mental_mastery_playbook.md
+│   ├── beyond-the-arguments.md
+│   ├── mental-mastery-playbook.md
 │   ├── personal-code.md
-│   └── trust_and_communication.md
+│   └── trust-and-communication.md
 └── framework/
     └── the-abundance-and-purpose-compass.md
 ```
@@ -27,13 +27,13 @@ thought-logs/
 ### Journal
 
 - **[Shifting from Theory to Practice](journal/shifting-from-theory-to-practice.md)** — Moving from passive preparation to hands-on execution.
-- **[Reflection Log](journal/reflection_log.md)** — Ongoing observations and daily lessons learned.
+- **[Reflection Log](journal/reflection-log.md)** — Ongoing observations and daily lessons learned.
 
 ### Mental Models
 
-- **[Beyond the Argument: Choosing Solutions Over Noise](mental-models/beyond_the_arguments.md)** — Choiceless awareness, empty boats, and building quiet proof of work over winning debates.
-- **[Trust Over Fear: High-Signal Communication](mental-models/trust_and_communication.md)** — Defaulting to brevity and anchoring deeper explanations in **Result → Impact → Reason**.
-- **[Mental Mastery Playbook](mental-models/mental_mastery_playbook.md)** — Practical systems for focus, self-regulation, and clarity.
+- **[Beyond the Argument: Choosing Solutions Over Noise](mental-models/beyond-the-arguments.md)** — Choiceless awareness, empty boats, and building quiet proof of work over winning debates.
+- **[Trust Over Fear: High-Signal Communication](mental-models/trust-and-communication.md)** — Defaulting to brevity and anchoring deeper explanations in **Result → Impact → Reason**.
+- **[Mental Mastery Playbook](mental-models/mental-mastery-playbook.md)** — Practical systems for focus, self-regulation, and clarity.
 - **[Personal Code](mental-models/personal-code.md)** — Core operating principles and personal boundaries.
 
 ### Framework
