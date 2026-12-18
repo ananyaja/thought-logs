@@ -1,3 +1,10 @@
+---
+title: Restraint and Letting Others Learn
+date: 2026-12-15
+tags:
+  - reflection
+  - journal
+---
 # Restraint and Letting Others Learn
 
 **Date:** 2026-12-15

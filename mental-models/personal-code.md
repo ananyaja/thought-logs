@@ -1,4 +1,10 @@
-
+---
+title: Personal Code
+date: 2026-11-18
+tags:
+  - mental-models
+  - clarity
+---
 ## Part I: Core Mindset & Boundaries
 1. **Survival First:** Financial and physical safety always come before pleasing others, keeping up appearances, or forcing politeness.
 2. **Never Freeze or Stay Stuck:** If a thought loop, an impossible decision, or a bad situation has no immediate answer, refuse to stare at it. Move your body, change the task, or step away.

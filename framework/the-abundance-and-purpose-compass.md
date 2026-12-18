@@ -1,3 +1,10 @@
+---
+title: The Abundance and Purpose Compass
+date: 2026-11-08
+tags:
+  - framework
+  - direction
+---
 # The Abundance and Purpose Compass
 
 An operational framework for intellectual sovereignty, resilient execution, and high-leverage service.

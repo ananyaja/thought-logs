@@ -1,3 +1,10 @@
+---
+title: Trust Over Fear: High-Signal Communication
+date: 2026-12-13
+tags:
+  - mental-models
+  - clarity
+---
 # Trust Over Fear: High-Signal Communication
 
 > *"Keep everyday communication short and simple. Save depth for building trust."*

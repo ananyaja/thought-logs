@@ -1,3 +1,10 @@
+---
+title: The Mental Mastery Playbook: Prisons & The Cost of Growth
+date: 2026-12-13
+tags:
+  - mental-models
+  - clarity
+---
 # The Mental Mastery Playbook: Prisons & The Cost of Growth
 
 > "The most dangerous prisons don't have walls. They have beliefs. Becoming better sounds noble until you realize what it demands: you have to disappoint old habits, outgrow familiar people, and sometimes become a stranger to the version of you that once felt safe."

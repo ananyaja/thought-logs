@@ -1,3 +1,10 @@
+---
+title: Beyond the Argument: Choosing Solutions Over Noise
+date: 2026-12-13
+tags:
+  - mental-models
+  - clarity
+---
 # Beyond the Argument: Choosing Solutions Over Noise
 
 > *"The lion did not punish the donkey for being wrong; he punished the tiger for wasting time arguing with someone who refused to see."*

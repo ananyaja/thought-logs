@@ -1,3 +1,10 @@
+---
+title: Emotional Maturity in Ordinary Friction
+date: 2026-12-15
+tags:
+  - reflection
+  - journal
+---
 # Emotional Maturity in Ordinary Friction
 
 **Date:** 2026-12-15  

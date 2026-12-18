@@ -1,3 +1,10 @@
+---
+title: Shifting from Theory to Practice
+date: 2026-11-08
+tags:
+  - reflection
+  - journal
+---
 # Shifting from Theory to Practice
 
 For years, learning can feel like an endless race—a loop of reading, studying, and preparing for a finish line that constantly moves. You accumulate notes and theories, trusting a system that promises clarity if you just study "one more thing."

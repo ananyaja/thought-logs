@@ -1,3 +1,10 @@
+---
+title: Reflection Log: The Anchor of Action and Inner Simplicity
+date: 2026-12-13
+tags:
+  - reflection
+  - journal
+---
 # Reflection Log: The Anchor of Action and Inner Simplicity
 
 When you feel the pull to constantly search for the next thing, or when you worry about letting valuable lessons slip away, turning inward through quiet practice makes all the difference.
