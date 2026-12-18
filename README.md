@@ -27,23 +27,26 @@ thought-logs/
 ```
 ## Index
 
+<!-- AUTO-INDEX:START -->
+
 ### Journal
 
-- **[Shifting from Theory to Practice](journal/shifting-from-theory-to-practice.md)** — Moving from passive preparation to hands-on execution.
-- **[Reflection Log](journal/reflection-log.md)** — Ongoing observations and daily lessons learned.
-- **[Emotional Maturity (2026-12-15)](journal/2026-12-15-emotional-maturity.md)** — Dated reflection entry.
-- **[Restraint and Learning (2026-12-15)](journal/2026-12-15-restraint-and-learning.md)** — Dated reflection entry.
+- **[Emotional Maturity in Ordinary Friction](journal/2026-12-15-emotional-maturity.md)** — `2026-12-15`
+- **[Restraint and Letting Others Learn](journal/2026-12-15-restraint-and-learning.md)** — `2026-12-15`
+- **[Reflection Log: The Anchor of Action and Inner Simplicity](journal/reflection-log.md)** — `2026-12-13`
+- **[Shifting from Theory to Practice](journal/shifting-from-theory-to-practice.md)** — `2026-11-08`
 
 ### Mental Models
 
-- **[Beyond the Argument: Choosing Solutions Over Noise](mental-models/beyond-the-arguments.md)** — Choiceless awareness, empty boats, and building quiet proof of work over winning debates.
-- **[Trust Over Fear: High-Signal Communication](mental-models/trust-and-communication.md)** — Defaulting to brevity and anchoring deeper explanations in **Result → Impact → Reason**.
-- **[Mental Mastery Playbook](mental-models/mental-mastery-playbook.md)** — Practical systems for focus, self-regulation, and clarity.
-- **[Personal Code](mental-models/personal-code.md)** — Core operating principles and personal boundaries.
-- **[When the Grip Opens](mental-models/when-the-grip-opens.md)** — The tortoise-and-birds fable paired with Krishnamurti’s *"the controller is the controlled"* on why trying to manage outside opinions breaks focus.
+- **[Beyond the Argument: Choosing Solutions Over Noise](mental-models/beyond-the-arguments.md)** — `2026-12-13`
+- **[The Mental Mastery Playbook: Prisons & The Cost of Growth](mental-models/mental-mastery-playbook.md)** — `2026-12-13`
+- **[Personal Code](mental-models/personal-code.md)** — `2026-11-18`
+- **[Trust Over Fear: High-Signal Communication](mental-models/trust-and-communication.md)** — `2026-12-13`
+- **["When the Grip Opens"](mental-models/when-the-grip-opens.md)** — `2026-12-18`
 
 ### Framework
 
-- **[The Abundance and Purpose Compass](framework/the-abundance-and-purpose-compass.md)** — Guiding framework for intentional direction and meaningful work.
+- **[The Abundance and Purpose Compass](framework/the-abundance-and-purpose-compass.md)** — `2026-11-08`
 
+<!-- AUTO-INDEX:END -->
 *“Isolation is not innovation. Learning can never be a lonely race.”* 
