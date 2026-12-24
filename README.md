@@ -18,16 +18,16 @@ thought-logs/
 │   └── shifting-from-theory-to-practice.md
 ├── mental-models/
 │   ├── beyond-the-arguments.md
+│   ├── cost-of-unasked-help.md
 │   ├── mental-mastery-playbook.md
 │   ├── personal-code.md
 │   ├── trust-and-communication.md
 │   └── when-the-grip-opens.md
 └── framework/
     └── the-abundance-and-purpose-compass.md
+
 ```
 ## Index
-
-<!-- AUTO-INDEX:START -->
 
 ### Journal
 
@@ -39,6 +39,7 @@ thought-logs/
 ### Mental Models
 
 - **[Beyond the Argument: Choosing Solutions Over Noise](mental-models/beyond-the-arguments.md)** — `2026-12-13`
+- **[The Cost of Unasked Help: Notes from the Hen and the Cobra](mental-models/cost-of-unasked-help.md)** — `2026-12-24`
 - **[The Mental Mastery Playbook: Prisons & The Cost of Growth](mental-models/mental-mastery-playbook.md)** — `2026-12-13`
 - **[Personal Code](mental-models/personal-code.md)** — `2026-11-18`
 - **[Trust Over Fear: High-Signal Communication](mental-models/trust-and-communication.md)** — `2026-12-13`
@@ -48,5 +49,16 @@ thought-logs/
 
 - **[The Abundance and Purpose Compass](framework/the-abundance-and-purpose-compass.md)** — `2026-11-08`
 
-<!-- AUTO-INDEX:END -->
-*“Isolation is not innovation. Learning can never be a lonely race.”* 
+*“Isolation is essential for innovation and deep study. Learning is fundamentally about personal growth—not performance for others, nor a race with them.”*
+
+## Credits
+
+Developed with assistance from Gemini.
+
+## License
+
+This work is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+
+```
+
+```
