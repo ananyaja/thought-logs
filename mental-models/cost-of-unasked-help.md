@@ -18,3 +18,6 @@ A cobra injured itself on cactus spines and stayed silent even when a hen asked 
 
 - Where am I giving disproportionate effort to situations that never asked for it?
 - How do I keep empathy intact while still respecting self-preservation?
+
+## Related Essay
+- **[Protecting Your Deep Work: Thresholds, *Atithi Devo Bhava*, and the Cat and the Bird](https://shortnminimalist.blogspot.com/2026/12/protecting-deep-work-thresholds-cat-and-bird.html)** — Expanded reflection on Blogger.
