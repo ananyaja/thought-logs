@@ -54,7 +54,12 @@ thought-logs/
 
 <!-- AUTO-INDEX:END -->
 
-*“Isolation is essential for innovation and deep study. Learning is fundamentally about personal growth—not performance for others, nor a race with them.”*
+> *“Isolation is essential for innovation and deep study. Learning is fundamentally about personal growth—not performance for others, nor a race with them.”*
+
+### Core Principles
+- **Depth over volume:** Time spent and wealth accumulated aren’t the only measures of innovation. The real metrics are intensity, interest, intention, and depth.
+- **Manual before automated:** Building a simple, manual workflow today is the clearest foundation for a practical, automated system tomorrow.
+- **Observation first:** Paying close attention to how things actually work matters more than rushing to produce.
 
 ## Credits
 
